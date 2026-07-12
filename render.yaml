@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: shoppers-intent-api
+    env: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerCommand: uvicorn api.main:app --host 0.0.0.0 --port 8000
